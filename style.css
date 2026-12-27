@@ -1,0 +1,109 @@
+/* --- Variables --- */
+:root {
+  --background: #fbf6ee;
+  --primary: #b23a2e;
+  --accent: #6b7a3a;
+  --muted: #f0e5d3;
+  --text: #2a1e18;
+}
+
+/* --- Global Settings --- */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: Nunito, Montserrat, sans-serif;
+  color: var(--text);
+  background-color: var(--background);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  margin: 2rem auto;
+  gap: 1.5rem;
+  width: 80%;
+  max-width: 1000px;
+}
+
+/* --- Header --- */
+#header {
+  font-family: Italiana;
+  color: var(--primary);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 0.5rem;
+  position: relative;
+  width: 100%;
+}
+
+#header h1 {
+  padding: 0 1rem;
+  font-size: 2.5rem;
+  font-weight: bold;
+}
+
+#header h2 {
+  font-style: italic;
+  font-size: 1.2rem;
+}
+
+#header a {
+  color: var(--primary);
+  text-decoration: none;
+  font-weight: bold;
+}
+
+/* --- Main --- */
+#main {
+  display: flex;
+  flex-direction: column;
+  gap: 1.3rem;
+}
+
+#image {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 0.5rem;
+  font-style: italic;
+  font-size: 0.8rem;
+}
+
+#image img {
+  border-radius: 1rem;
+  width: 80%;
+}
+
+#image a {
+  color: var(--text);
+}
+
+ul,
+ol {
+  margin-top: 0.5rem;
+  padding-left: 20px;
+}
+
+ul li a {
+  color: var(--text);
+  text-decoration: none;
+  font-weight: bolder;
+}
+
+/* --- Footer --- */
+#footer {
+  margin-top: 1.5rem;
+  text-align: center;
+}
+
+#footer i {
+  color: var(--accent);
+}
+
+span {
+  color: var(--accent);
+  font-weight: 600;
+}

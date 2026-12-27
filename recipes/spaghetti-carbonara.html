@@ -4,25 +4,36 @@
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>Recipe - Spaghetti Carbonara</title>
+    <link rel="stylesheet" href="../style.css" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Italiana&family=Montserrat:ital,wght@0,100..900;1,100..900&family=Nunito:ital,wght@0,200..1000;1,200..1000&display=swap"
+      rel="stylesheet"
+    />
   </head>
   <body>
-    <h1>Spaghetti alla Carbonara</h1>
-    <a href="../index.html">Home</a>
+    <div id="header">
+      <h1>Spaghetti alla Carbonara</h1>
+      <a href="../index.html"><i class="fa-solid fa-arrow-left"></i> Back</a>
+    </div>
 
     <div id="main">
-      <img src="../images/spaghetti-carbonara.jpg" alt="Spaghetti Carbonara" />
-      <p>
-        Foto von
-        <a
-          href="https://unsplash.com/de/@fresh_studio?utm_source=unsplash&amp;utm_medium=referral&amp;utm_content=creditCopyText"
-          >Zoran Borojevic</a
-        >
-        auf
-        <a
-          href="https://unsplash.com/de/fotos/nudelschale-auf-weissem-keramikteller--5FECW242og?utm_source=unsplash&amp;utm_medium=referral&amp;utm_content=creditCopyText"
-          >Unsplash</a
-        >
-      </p>
+      <div id="image">
+        <img src="../images/spaghetti-carbonara.jpg" alt="Spaghetti Carbonara" />
+        <p>
+          Photo by
+          <a
+            href="https://unsplash.com/de/@fresh_studio?utm_source=unsplash&amp;utm_medium=referral&amp;utm_content=creditCopyText"
+            >Zoran Borojevic</a
+          >
+          on
+          <a
+            href="https://unsplash.com/de/fotos/nudelschale-auf-weissem-keramikteller--5FECW242og?utm_source=unsplash&amp;utm_medium=referral&amp;utm_content=creditCopyText"
+            >Unsplash</a
+          >
+        </p>
+      </div>
       <div>
         <h3>Ingredients:</h3>
         <ul>
@@ -37,10 +48,6 @@
       <div>
         <h3>Steps:</h3>
         <ol>
-          <li>
-            Bring a large pot of lightly salted water to a boil (go easy on the salt, as the cheese
-            and guanciale are already salty).
-          </li>
           <li>
             Bring a large pot of lightly salted water to a boil (go easy on the salt, as the cheese
             and guanciale are already salty).
@@ -68,9 +75,11 @@
     </div>
     <div id="footer">
       <p>
-        Officially approved by a real Italian (me). Please don't break the spaghetti. <br />
-        Built for The Odin Project
+        <i class="fa-solid fa-circle-check"></i> Officially approved by a real Italian (me). Please
+        don't break the spaghetti. <br />
+        <span>Built for The Odin Project</span>
       </p>
     </div>
+    <script src="https://kit.fontawesome.com/2e2d11938b.js" crossorigin="anonymous"></script>
   </body>
 </html>
